@@ -44,3 +44,14 @@ python -m rellm.run.edit --editor softedit --model_name llama --dataset_name pro
 `*_soft` uses the full answer distribution. `ft_retrain`, `mend_retrain`, `ts_soft`, `bc_soft`, and `ats_soft` take `--no-sequential`.
 
 Table 1 scores from a saved eval file: `notebooks/main_table.ipynb`.
+
+### Citation
+To cite this work, please use the following bibtex.
+```
+@article{qiu2026one,
+  title={One-Shot Calibration via Model Editing},
+  author={Qiu, Jiaxing and Hakso, Luke and Daneshjou, Roxana and Alaa, Ahmed and Hartvigsen, Thomas},
+  journal={arXiv preprint arXiv:2611.20562},
+  year={2026}
+}
+```
